@@ -47,6 +47,16 @@ body {
   }
 }
 
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-14px) scale(1.03);
+  }
+}
+
 .animate-marquee {
   animation: marquee-scroll 38s linear infinite;
 }
@@ -55,9 +65,14 @@ body {
   animation: marquee-scroll-reverse 42s linear infinite;
 }
 
+.animate-float-slow {
+  animation: float-slow 10s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-marquee,
-  .animate-marquee-reverse {
+  .animate-marquee-reverse,
+  .animate-float-slow {
     animation: none;
   }
 }

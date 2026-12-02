@@ -137,89 +137,89 @@ export function ContactAndFaqSection() {
 
           <Reveal variant="card" delay={120}>
             <div className="relative overflow-hidden rounded-[24px] border border-[rgba(17,17,17,0.08)] bg-gradient-to-br from-[#faf8f6] via-white to-[#f6f3ef] p-[28px] shadow-sm md:p-[36px]">
-            <h3 className="mb-6 text-[24px] font-semibold text-[#111111]">
-              Get In Touch
-            </h3>
-            <form
-              onSubmit={handleContactSubmit}
-              className="flex flex-col gap-4"
-            >
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <h3 className="mb-6 text-[24px] font-semibold text-[#111111]">
+                Get In Touch
+              </h3>
+              <form
+                onSubmit={handleContactSubmit}
+                className="flex flex-col gap-4"
+              >
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <label className="flex flex-col gap-1.5 text-[14px] font-medium text-[#111111]">
+                    Your Name
+                    <input
+                      type="text"
+                      required
+                      value={name}
+                      onChange={(e) => setName(e.target.value)}
+                      placeholder="Enter your name"
+                      className="h-[46px] rounded-[12px] border border-[rgba(17,17,17,0.12)] bg-white px-4 text-[14px] text-[#111111] outline-none transition focus:border-[#111111]"
+                    />
+                  </label>
+                  <label className="flex flex-col gap-1.5 text-[14px] font-medium text-[#111111]">
+                    Work email
+                    <input
+                      type="email"
+                      required
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                      placeholder="you@brand.com"
+                      className="h-[46px] rounded-[12px] border border-[rgba(17,17,17,0.12)] bg-white px-4 text-[14px] text-[#111111] outline-none transition focus:border-[#111111]"
+                    />
+                  </label>
+                </div>
+
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  <label className="flex flex-col gap-1.5 text-[14px] font-medium text-[#111111]">
+                    Phone
+                    <input
+                      type="tel"
+                      value={phone}
+                      onChange={(e) => setPhone(e.target.value)}
+                      placeholder="Enter number"
+                      className="h-[46px] rounded-[12px] border border-[rgba(17,17,17,0.12)] bg-white px-4 text-[14px] text-[#111111] outline-none transition focus:border-[#111111]"
+                    />
+                  </label>
+                  <label className="flex flex-col gap-1.5 text-[14px] font-medium text-[#111111]">
+                    Subject
+                    <input
+                      type="text"
+                      value={subject}
+                      onChange={(e) => setSubject(e.target.value)}
+                      placeholder="Your query"
+                      className="h-[46px] rounded-[12px] border border-[rgba(17,17,17,0.12)] bg-white px-4 text-[14px] text-[#111111] outline-none transition focus:border-[#111111]"
+                    />
+                  </label>
+                </div>
+
                 <label className="flex flex-col gap-1.5 text-[14px] font-medium text-[#111111]">
-                  Your Name
-                  <input
-                    type="text"
+                  Message
+                  <textarea
+                    rows={4}
                     required
-                    value={name}
-                    onChange={(e) => setName(e.target.value)}
-                    placeholder="Enter your name"
-                    className="h-[46px] rounded-[12px] border border-[rgba(17,17,17,0.12)] bg-white px-4 text-[14px] text-[#111111] outline-none transition focus:border-[#111111]"
+                    value={message}
+                    onChange={(e) => setMessage(e.target.value)}
+                    placeholder="Enter your message"
+                    className="rounded-[12px] border border-[rgba(17,17,17,0.12)] bg-white p-4 text-[14px] text-[#111111] outline-none transition focus:border-[#111111]"
                   />
                 </label>
-                <label className="flex flex-col gap-1.5 text-[14px] font-medium text-[#111111]">
-                  Work email
-                  <input
-                    type="email"
-                    required
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    placeholder="you@brand.com"
-                    className="h-[46px] rounded-[12px] border border-[rgba(17,17,17,0.12)] bg-white px-4 text-[14px] text-[#111111] outline-none transition focus:border-[#111111]"
-                  />
-                </label>
-              </div>
 
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <label className="flex flex-col gap-1.5 text-[14px] font-medium text-[#111111]">
-                  Phone
-                  <input
-                    type="tel"
-                    value={phone}
-                    onChange={(e) => setPhone(e.target.value)}
-                    placeholder="Enter number"
-                    className="h-[46px] rounded-[12px] border border-[rgba(17,17,17,0.12)] bg-white px-4 text-[14px] text-[#111111] outline-none transition focus:border-[#111111]"
-                  />
-                </label>
-                <label className="flex flex-col gap-1.5 text-[14px] font-medium text-[#111111]">
-                  Subject
-                  <input
-                    type="text"
-                    value={subject}
-                    onChange={(e) => setSubject(e.target.value)}
-                    placeholder="Your query"
-                    className="h-[46px] rounded-[12px] border border-[rgba(17,17,17,0.12)] bg-white px-4 text-[14px] text-[#111111] outline-none transition focus:border-[#111111]"
-                  />
-                </label>
-              </div>
-
-              <label className="flex flex-col gap-1.5 text-[14px] font-medium text-[#111111]">
-                Message
-                <textarea
-                  rows={4}
-                  required
-                  value={message}
-                  onChange={(e) => setMessage(e.target.value)}
-                  placeholder="Enter your message"
-                  className="rounded-[12px] border border-[rgba(17,17,17,0.12)] bg-white p-4 text-[14px] text-[#111111] outline-none transition focus:border-[#111111]"
-                />
-              </label>
-
-              <div className="mt-2 flex flex-wrap items-center gap-4">
-                <ActionPill type="submit" className={loading ? "opacity-75 pointer-events-none" : ""}>
-                  {loading ? "Sending..." : "Start a Conversation"}
-                </ActionPill>
-                {submitted && (
-                  <span className="text-[14px] font-medium text-[#365e48]">
-                    Thank you! Our team will be in touch shortly.
-                  </span>
-                )}
-                {error && (
-                  <span className="text-[14px] font-medium text-red-600">
-                    {error.message || "Could not send message. Please try again."}
-                  </span>
-                )}
-              </div>
-            </form>
+                <div className="mt-2 flex flex-wrap items-center gap-4">
+                  <ActionPill type="submit" className={loading ? "opacity-75 pointer-events-none" : ""}>
+                    {loading ? "Sending..." : "Start a Conversation"}
+                  </ActionPill>
+                  {submitted && (
+                    <span className="text-[14px] font-medium text-[#365e48]">
+                      Thank you! Our team will be in touch shortly.
+                    </span>
+                  )}
+                  {error && (
+                    <span className="text-[14px] font-medium text-red-600">
+                      {error.message || "Could not send message. Please try again."}
+                    </span>
+                  )}
+                </div>
+              </form>
             </div>
           </Reveal>
         </div>
@@ -266,17 +266,15 @@ export function ContactAndFaqSection() {
                     </span>
                     <span
                       aria-hidden="true"
-                      className={`flex size-[34px] shrink-0 items-center justify-center rounded-full bg-[#f5f4f2] text-[18px] font-medium text-[#111111] transition-transform duration-200 ${
-                        isOpen ? "rotate-45" : ""
-                      }`}
+                      className={`flex size-[34px] shrink-0 items-center justify-center rounded-full bg-[#f5f4f2] text-[18px] font-medium text-[#111111] transition-transform duration-200 ${isOpen ? "rotate-45" : ""
+                        }`}
                     >
                       +
                     </span>
                   </button>
                   <div
-                    className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-                      isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
-                    }`}
+                    className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                      }`}
                   >
                     <div className="overflow-hidden">
                       <p className="mt-3 pl-[56px] pr-10 text-[14px] font-normal leading-[22px] tracking-[0.5px] text-[#6f6f6f]">

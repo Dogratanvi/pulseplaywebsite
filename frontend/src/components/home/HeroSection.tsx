@@ -15,7 +15,7 @@ export function HeroSection() {
         className="pointer-events-none absolute inset-0 overflow-hidden"
       >
         <div
-          className="absolute -left-[10%] top-[220px] h-[640px] w-[60%] rounded-full opacity-90 blur-3xl"
+          className="animate-float-slow absolute -left-[10%] top-[220px] h-[640px] w-[60%] rounded-full opacity-90 blur-3xl"
           style={{
             background:
               "radial-gradient(circle, rgba(207,232,218,0.85) 0%, rgba(207,232,218,0) 70%)",
@@ -29,7 +29,7 @@ export function HeroSection() {
           }}
         />
         <div
-          className="absolute -right-[8%] top-[180px] h-[640px] w-[55%] rounded-full opacity-85 blur-3xl"
+          className="animate-float-slow absolute -right-[8%] top-[180px] h-[640px] w-[55%] rounded-full opacity-85 blur-3xl [animation-delay:2.5s]"
           style={{
             background:
               "radial-gradient(circle, rgba(220,214,244,0.85) 0%, rgba(220,214,244,0) 70%)",

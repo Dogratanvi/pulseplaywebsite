@@ -167,6 +167,7 @@ export function ImagineSection() {
         </Reveal>
 
         {/* 4-Pillar smooth flex-grow accordion (hover & click) */}
+        <Reveal variant="card" delay={100} className="w-full">
         <div className="flex w-full flex-col gap-[14px] lg:h-[470px] lg:flex-row">
           {PILLARS.map((pillar, idx) => {
             const isOpen = activeIndex === idx;
@@ -256,6 +257,7 @@ export function ImagineSection() {
             );
           })}
         </div>
+        </Reveal>
 
         <Reveal variant="up" delay={160}>
           <ActionPill href="#services">View Functions</ActionPill>

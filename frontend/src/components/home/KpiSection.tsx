@@ -19,7 +19,7 @@ export function KpiSection() {
         {/* Pastel ambient glows */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -left-[200px] top-[180px] h-[520px] w-[720px] rounded-full opacity-90 blur-3xl"
+          className="animate-float-slow pointer-events-none absolute -left-[200px] top-[180px] h-[520px] w-[720px] rounded-full opacity-90 blur-3xl"
           style={{
             background:
               "radial-gradient(circle, rgba(207,232,218,0.85) 0%, rgba(207,232,218,0) 70%)",
@@ -43,7 +43,7 @@ export function KpiSection() {
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-[100px] top-[260px] h-[480px] w-[620px] rounded-full opacity-85 blur-3xl"
+          className="animate-float-slow pointer-events-none absolute -right-[100px] top-[260px] h-[480px] w-[620px] rounded-full opacity-85 blur-3xl [animation-delay:3s]"
           style={{
             background:
               "radial-gradient(circle, rgba(211,231,242,0.85) 0%, rgba(211,231,242,0) 70%)",
