@@ -4,14 +4,18 @@
 import { gql } from "@apollo/client";
 import { useQuery } from "@apollo/client/react";
 
+interface HealthData {
+    health: string;
+}
+
 const GET_HEALTH = gql`
-  query GetHealth {
-    health
-  }
+    query GetHealth {
+        health
+    }
 `;
 
 export default function TestGraphQL() {
-    const { loading, error, data } = useQuery(GET_HEALTH);
+    const { loading, error, data } = useQuery<HealthData>(GET_HEALTH);
 
     if (loading) {
         return <p>Connecting to backend...</p>;
